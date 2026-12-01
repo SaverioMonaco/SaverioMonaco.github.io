@@ -1,21 +1,73 @@
-I am writing to express my strong interest in the Los Alamos National Laboratory Quantum Computing Summer School.
+% Body of the motivation letter. The header, title, opening, closing and
+% signature come from application.yaml. Available helpers:
+% \begin{point}{Lead-in} ... \end{point}   accent side-bar paragraph \cite{key}
+% your papers or references.bib
+
+I am writing to express my strong interest in the 2027 Los Alamos Quantum
+Computing Summer School.
 
 \begin{point}{Current research}
-	I am currently pursuing a PhD at DESY in Hamburg, where my research focuses on leveraging quantum machine learning techniques for high-energy physics simulations.
-	My long-term goal is to develop more efficient and scalable methods for simulating next-generation calorimeters, addressing the exponential growth in data complexity and volume anticipated in future experiments.
+	I am in the final year of my PhD at DESY Hamburg, where I work on quantum
+	computing in the CMS group. My main task is to study possible quantum
+	machine learning models for detector simulation, hence quantum
+	generative models on calorimeter datasets. Throughout my PhD, I have found
+	the development of such models quite intricate, since standard approaches
+	do not scale well and offer limited results in terms of quality.
 \end{point}
 
-\begin{point}{About myself}
-	I have built a solid foundation in quantum information science, beginning with my Master's degree, where I focused on Quantum Information, Tensor Networks, and related topics. My interest in these areas led me to further develop my skills through an internship at CERN OpenLab, where I worked on both supervised and unsupervised quantum machine learning models for phase detection in spin systems \cite{ANNNIcern}. In my Master’s thesis, I compared QML methods to Tensor Network approaches for \emph{jet tagging} at LHCb. Currently, as a PhD student at DESY, I am exploring the potential of quantum generative models to simulate high-energy physics events.\\
-	In addition to my academic work, my strongest strength in the field lies in my passion for programming in general. I am dedicated to continuously improving my skills. Specifically, in relation to my work, this passion has driven me to develop strong proficiency with many quantum computing libraries such as Pennylane, Qiskit, and Quimb, and I am currently expanding my expertise into Julia libraries.
+\begin{point}{Pauli propagation}
+	% Train classically, deploy on quantum
+	For this reason, I spent the last part of my PhD on the ``train on
+	classical, deploy on quantum'' approach. In particular, I tried to extend
+	the training of generative models proposed in the paper of the same name to
+	locally scrambling circuits, largely inspired by the paper ``Classically
+	estimating observables of noiseless quantum circuits''.
+
+	% Library
+	To make this pipeline practical, I developed a small library built on top
+	of PennyLane. It was initially written fully in Python, but after realizing
+	the large gap in performance with respect to similar libraries, I moved
+	the backend to Rust, which made it competitive with other Pauli
+	propagation libraries. I am currently benchmarking it against two of them
+	for my thesis.
+
+	% CaloPauli
+	As a final step, I am currently trying to integrate this approach into a
+	hybrid model to generate calorimeter showers for the CaloChallenge
+	datasets. A hybrid design is necessary, since the output space of the
+	quantum circuit is too limited for realistic showers, and classical
+	post-processing is needed to reach the full dimensionality of the data.
+	Using a quantum computer as a prior for a classical generative model has
+	already been investigated, and it is not known to bring a significant
+	advantage. Still, I consider it a valuable test of the approach and a
+	meaningful deliverable for my PhD project.
 \end{point}
 
-\begin{point}{Research goals and interests}
-	I am particularly interested in rethinking algorithms to handle a larger number of features, which would enable the application of my models to image data. A key challenge to such scaling, especially in generative modeling, is the Barren Plateau problem.\\
-	I am indeed particularly drawn to the opportunity to attend the summer school at LANL, as it will allow me to engage with its group, whose work I have been following closely, primarily on the topics of the Barren Plateau and Classical Simulability.
-	Particularly, I recently reviewed a paper \cite{zoe} coauthored by Marco Cerezo, which introduced techniques that allowed me to upscale my generative model and embed MNIST images. While I successfully implemented these techniques and developed a training routine, the results have not been satisfactory, likely due to critical trainability issues arising from the large qubit counts I am simulating. I am eager to investigate these challenges further and explore potential solutions.
-\end{point}
+\begin{point}{Why this school}
+	% My approach is basic + LANL group
+	I am aware that my approach to Pauli propagation is still fairly basic,
+	since I mostly use it as a tool to train known quantum machine learning
+	models. I greatly appreciate the work of your team and your collaborators in
+	Lausanne on more in-depth studies of the method, and on classical
+	simulability in general, which has significantly influenced my PhD.
 
-I am excited about the opportunity to collaborate with the leading team of researchers at LANL, whose contributions have significantly influenced my research path.
+	% Pruning
+	While working with it, I came to believe that there might still be
+	unexplored pruning strategies for subfamilies of quantum circuits, tailored
+	to the geometry of the ansatz, and this is a direction I would be very
+	interested in exploring with your team.
+
+	% Benefit
+	More generally, I would greatly benefit from working closely with such a
+	high-quality theoretical group, both to better understand the limits of
+	these methods for the generative models I am studying and to strengthen my
+	theoretical background. The Summer School would also give me hands-on
+	experience with different quantum hardware platforms.
+
+	% US after the PhD
+	Moreover, after my PhD I am strongly attracted to continuing my research in
+	the United States, and LANL would definitely be the best way to dip my toes
+	into it.
+\end{point}
 
 Thank you for your consideration.

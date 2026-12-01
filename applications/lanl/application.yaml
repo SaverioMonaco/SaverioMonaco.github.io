@@ -35,13 +35,13 @@ cv:
   # Entries to drop, per section: any substring of the entry's title,
   # organization, etc. For publications: the bib key or part of the title.
   hide_entries:
-    publications: ["monacostudy"]
+  # publications: ["monacostudy"]
   #  experience: ["ParityQC"]
   #  talks: ["Some workshop"]
   #  publications: ["qpce"]
 
 letter:
-  title: "Application for 2025 Los Alamos Quantum Computing Summer School"
+  title: "Application for 2027 Los Alamos Quantum Computing Summer School"
   opening: "Dear LANL Recruitment Team,"
   closing: "Sincerely,"
   # Logo shown top-right: put the image in this folder and give its file name
